@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac Julian M. Ferriol | Mechanical Engineering Student</title>
+<meta name="description" content="Portfolio of Mac Julian M. Ferriol, a BS Mechanical Engineering student at Rizal Technological University with a math-first approach and a focus on aircraft maintenance and fleet engineering.">
+<meta name="theme-color" content="#EDF1F4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mac Julian M. Ferriol | Mechanical Engineering Student">
+<meta property="og:description" content="Math-first mechanical engineering student heading toward aircraft maintenance and fleet engineering.">
+<!-- TODO: add <meta property="og:image" content="https://YOUR-SITE/og.png"> (1200x630) and <meta property="og:url"> after you deploy -->
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E1F2E'/%3E%3Ctext x='16' y='23' font-size='19' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23F5B700'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<script>
+/* Set theme before first paint: saved choice, else system preference */
+(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
+if(!t)t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')})();
+</script>
+<style>
+/* ---------- Tokens ---------- */
+:root{--bg:#EDF1F4;--surface:#fff;--ink:#0E1F2E;--muted:#435667;--line:#C5D0D9;--accent:#0B5FA5;--tag:#F5B700;--r:4px;color-scheme:light}
+:root[data-theme=dark]{--bg:#0A1622;--surface:#101F2F;--ink:#E8EFF5;--muted:#9DB0C2;--line:#243749;--accent:#6CB6FF;color-scheme:dark}
+
+/* ---------- Base ---------- */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:6rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3,h4{margin:0;line-height:1.05}
+h2,.mark,.mail{font-stretch:125%;font-weight:800}
+a{color:var(--accent);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--ink);color:var(--bg);padding:.7rem 1rem;z-index:20}
+.skip:focus{top:1rem}
+
+/* ---------- Header ---------- */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1rem;padding:.35rem 0}
+.mark{color:var(--ink);text-decoration:none;font-size:1.1rem;padding:.5rem 0}
+.top nav{order:3;flex:1 0 100%;overflow-x:auto}
+.top ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;white-space:nowrap}
+.top nav a{display:block;padding:.7rem .7rem;color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
+.top nav a:hover{color:var(--accent)}
+#theme{font:inherit;font-size:.9rem;font-weight:600;min-height:44px;padding:0 .9rem;background:none;color:var(--ink);border:1px solid var(--line);border-radius:var(--r);cursor:pointer}
+#theme[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(min-width:800px){.top nav{order:0;flex:0 1 auto}}
+
+/* ---------- Hero ---------- */
+.hero{padding:clamp(2.5rem,7vw,5rem) 0 clamp(3rem,8vw,6rem)}
+h1{display:grid;gap:.2em}
+.first{font-size:clamp(1.1rem,3.4vw,1.7rem);font-weight:600}
+.last{font-size:clamp(3rem,15vw,9rem);font-stretch:125%;font-weight:800;line-height:.9;letter-spacing:-.02em}
+.hero-grid{display:grid;gap:2.5rem;margin-top:2.25rem}
+@media(min-width:900px){.hero-grid{grid-template-columns:1fr 1.05fr;align-items:center;gap:4rem}}
+.role{font-size:1.3rem;font-weight:600;line-height:1.3;max-width:30ch;margin:0 0 .9rem}
+.lede{color:var(--muted);max-width:52ch;margin:0 0 1.75rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 1.25rem;border:2px solid var(--ink);border-radius:var(--r);font-weight:700;text-decoration:none;color:var(--ink);transition:background .15s,color .15s,border-color .15s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.solid:hover{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+
+/* Wing demo: the one memorable element */
+.wing{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1rem 1.1rem}
+.wing svg{display:block;width:100%;height:auto}
+.air{stroke:var(--line);stroke-width:2;stroke-dasharray:10 9;fill:none}
+#foil path{fill:var(--ink)}
+#lift{stroke:var(--accent);stroke-width:4}
+#ah path{fill:var(--accent)}
+.wing label{display:flex;justify-content:space-between;font-weight:700;margin-top:.5rem}
+.wing input{width:100%;min-height:44px;accent-color:var(--accent)}
+.readout{margin:.1rem 0 .4rem}
+.readout b{font-size:1.4rem;font-variant-numeric:tabular-nums}
+.wing figcaption{color:var(--muted);font-size:.875rem;line-height:1.4}
+
+/* ---------- Sections ---------- */
+.sec{padding:clamp(3rem,7vw,5.5rem) 0;border-top:1px solid var(--line)}
+.sec>.wrap{display:grid;gap:1.5rem}
+h2{font-size:clamp(1.5rem,3.5vw,2rem)}
+@media(min-width:860px){.sec>.wrap{grid-template-columns:200px minmax(0,1fr);gap:3rem}.sec h2{position:sticky;top:6rem;align-self:start}}
+.sec p{margin:0 0 1rem;max-width:62ch}
+h3{font-size:1.2rem;font-weight:700}
+.sub{color:var(--muted);margin:.15rem 0 .4rem}
+
+/* Experience timeline (a real sequence by date) */
+.tl{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--line)}
+.tl li{position:relative;padding-bottom:2.25rem}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:calc(-1.5rem - 7px);top:.4rem;width:12px;height:12px;border-radius:50%;background:var(--tag);border:2px solid var(--ink)}
+.tl time{font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* Projects register */
+.grp{margin:2.5rem 0 .5rem;font-size:1rem;color:var(--muted);font-weight:600}
+.grp:first-child{margin-top:0}
+.reg{list-style:none;margin:0;padding:0}
+.row{display:grid;gap:.6rem 1.5rem;padding:1.15rem 0;border-top:1px solid var(--line)}
+.reg li:last-child{border-bottom:1px solid var(--line)}
+@media(min-width:700px){.row{grid-template-columns:minmax(0,1fr) 11rem;align-items:start}}
+.row h4{font-size:1.15rem;font-weight:700}
+.row p{margin:.3rem 0 0;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}
+.chip{background:var(--tag);color:#0E1F2E;font-weight:700;font-size:.8rem;padding:.15rem .55rem;border-radius:2px}
+.meta a{font-weight:600}
+
+/* Skills */
+.skills{display:grid;gap:1.5rem 2.5rem;margin:0}
+@media(min-width:700px){.skills{grid-template-columns:1fr 1fr}}
+.skills div{border-top:2px solid var(--ink);padding-top:.6rem}
+.skills dt{font-weight:700}
+.skills dd{margin:.2rem 0 0;color:var(--muted)}
+
+/* Education + courses */
+.plain{list-style:none;margin:0 0 2.25rem;padding:0}
+.plain li{padding:.9rem 0;border-top:1px solid var(--line)}
+.plain li:last-child{border-bottom:1px solid var(--line)}
+.plain strong{display:block}
+.plain span{color:var(--muted)}
+
+/* Contact */
+.mail{display:inline-block;font-size:clamp(1.15rem,4.4vw,2.25rem);overflow-wrap:anywhere;line-height:1.15;margin-bottom:1.75rem}
+.contact{list-style:none;margin:0 0 2rem;padding:0;display:grid;gap:.4rem}
+.contact span{display:inline-block;min-width:6rem;color:var(--muted)}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+/* ---------- Motion: one hero entrance, soft row fade; all off for reduced motion ---------- */
+@media(prefers-reduced-motion:no-preference){
+ .js .hero h1 span{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+ .js .hero h1 .last{animation-delay:.12s}
+ @keyframes rise{from{opacity:0;transform:translateY(.35em)}}
+ .js .row{opacity:0;transition:opacity .6s}
+ .js .row.in{opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+ <div class="wrap bar">
+  <a class="mark" href="#top" aria-label="Mac Julian M. Ferriol, back to top">M. Ferriol</a>
+  <nav aria-label="Primary"><ul>
+   <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li>
+   <li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <button id="theme" type="button" aria-pressed="false">Dark mode</button>
+ </div>
+</header>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+ <div class="wrap">
+  <h1><span class="first">Mac Julian M.</span><span class="last">Ferriol</span></h1>
+  <div class="hero-grid">
+   <div>
+    <p class="role">First-year BS Mechanical Engineering student at Rizal Technological University</p>
+    <p class="lede">Math-first and curious about how aircraft are kept safe to fly. I’m building toward a career in aircraft maintenance and fleet engineering.</p>
+    <div class="cta">
+     <a class="btn solid" href="FERRIOL_resume.pdf" download>Download resume</a>
+     <a class="btn" href="#projects">See projects</a>
+    </div>
+   </div>
+   <figure class="wing">
+    <svg viewBox="0 0 420 260" role="img" aria-label="A wing profile tilted to the chosen angle of attack, with an arrow above it showing lift">
+     <defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs>
+     <path class="air" d="M0 60H420M0 100H420M0 205H420M0 238H420"/>
+     <g id="foil"><path d="M60 150C60 132 100 120 150 120C220 120 290 140 320 150C290 154 220 162 150 162C100 162 60 166 60 150Z"/></g>
+     <line id="lift" x1="125" y1="116" x2="125" y2="60" marker-end="url(#ah)"/>
+    </svg>
+    <label for="aoa">Angle of attack <output id="deg">6°</output></label>
+    <input id="aoa" type="range" min="0" max="20" step="1" value="6">
+    <p class="readout" aria-live="polite">Lift coefficient about <b id="cl">0.66</b> <span id="note"></span></p>
+    <figcaption>An idealised thin-airfoil model, drawn for illustration. It echoes my wing model fan test but is not my test data.</figcaption>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about"><div class="wrap">
+ <h2>About</h2>
+ <div>
+  <p>I’m a first-year BS Mechanical Engineering student at Rizal Technological University with a strong mathematics foundation and basic AutoCAD and MATLAB skills.</p>
+  <p>I’ve worked on hands-on team projects, completed an 80-hour internship at NAMRIA, and I’m keenly interested in aircraft maintenance and fleet engineering. Based in BGC, Taguig City.</p>
+ </div>
+</div></section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="sec" id="experience"><div class="wrap">
+ <h2>Experience</h2>
+ <ol class="tl">
+  <li><time>2026</time><h3>NAMRIA</h3><p class="sub">Student Intern, 80 hours</p>
+   <p>Applied website analysis, UI/UX, and design thinking to create user-focused solutions.</p></li>
+  <li><time>2014 to 2020</time><h3>Mathematics Teachers Association of the Philippines</h3><p class="sub">Competitive mathematics training</p>
+   <p>Completed six years of competitive mathematics training and timed competitions.</p></li>
+ </ol>
+</div></section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="sec" id="projects"><div class="wrap">
+ <h2>Projects</h2>
+ <div>
+  <h3 class="grp">Software, built with a team</h3>
+  <ul class="reg">
+   <li class="row"><div><h4>E-Collect AI E-Waste System</h4><p>Co-built an IoT drop-box with AI item recognition, GCash voucher rewards, a user app, and an admin dashboard (MERN).</p></div>
+    <div class="meta"><span class="chip">Team</span><a href="https://ecollect-ai.vercel.app/info" rel="noopener">Live site</a></div></li>
+   <li class="row"><div><h4>One Community</h4><p>Co-built a barangay app for announcements, lost pets, flood warnings, and incident reports (MERN).</p></div>
+    <div class="meta"><span class="chip">Team</span><a href="https://onecommunity-tagmak.vercel.app" rel="noopener">Live site</a></div></li>
+  </ul>
+
+  <h3 class="grp">Mechanical design and prototyping</h3>
+  <ul class="reg">
+   <li class="row"><div><h4>E-Collect Drop-Box Redesign</h4><p>With a project partner, modeled the bin in AutoCAD and built a small prototype of its mechanism.</p></div><div class="meta"><span class="chip">Team</span></div></li>
+   <li class="row"><div><h4>Vibration Monitor</h4><p>With a project partner, used a sensor to compare balanced and unbalanced rotation.</p></div><div class="meta"><span class="chip">Team</span></div></li>
+   <li class="row"><div><h4>AutoCAD Part Drawing</h4><p>Drafted a practice mechanical part with dimensions and front, top, and side views.</p></div></li>
+  </ul>
+
+  <h3 class="grp">Analysis and testing</h3>
+  <ul class="reg">
+   <li class="row"><div><h4>Excel Maintenance Tracker</h4><p>Built a tracker with sample aircraft data that flags upcoming inspections.</p></div></li>
+   <li class="row"><div><h4>Beam and Stress Calculator</h4><p>Computed stress from load and area in Excel, compared it with material strength, and charted results.</p></div></li>
+   <li class="row"><div><h4>Wing Model Fan Test</h4><p>Tested small wing models in front of a fan and recorded how lift changed with angle.</p></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<!-- ============ SKILLS ============ -->
+<section class="sec" id="skills"><div class="wrap">
+ <h2>Skills</h2>
+ <dl class="skills">
+  <div><dt>Software</dt><dd>AutoCAD (basic), MATLAB (basic), Microsoft Excel</dd></div>
+  <div><dt>Engineering</dt><dd>Mechanical system analysis (basic), small-scale prototype testing, aircraft maintenance and airworthiness fundamentals</dd></div>
+  <div><dt>Mathematics</dt><dd>Calculus, quantitative and statistical analysis, numerical computation</dd></div>
+  <div><dt>Problem-solving</dt><dd>Logical reasoning, pattern recognition, observation, attention to detail</dd></div>
+  <div><dt>Digital</dt><dd>Website analysis and design, UI/UX, content structuring</dd></div>
+ </dl>
+</div></section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="sec" id="education"><div class="wrap">
+ <h2>Education and courses</h2>
+ <div>
+  <h3 class="grp">Education</h3>
+  <ul class="plain">
+   <li><strong>Rizal Technological University</strong><span>BS Mechanical Engineering, 2026 to present</span></li>
+   <li><strong>Treston International College</strong><span>Senior High School, STEM, 2024 to 2026. With Honors in Grades 11 and 12, and highest score in the Grade 11 first-semester Basic Calculus final exam.</span></li>
+  </ul>
+  <h3 class="grp">Online courses</h3>
+  <ul class="plain">
+   <li><strong>MATLAB Onramp</strong><span>MathWorks</span></li>
+   <li><strong>AutoCAD: Beginner to Professional Training</strong><span>Alison</span></li>
+   <li><strong>Aircraft Maintenance and Airworthiness</strong><span>Great Learning</span></li>
+   <li><strong>Fundamentals of Mechanics for Engineering</strong><span>UPV on edX</span></li>
+  </ul>
+ </div>
+</div></section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec" id="contact"><div class="wrap">
+ <h2>Contact</h2>
+ <div>
+  <p>Open to internships and conversations about aircraft maintenance and engineering.</p>
+  <a class="mail" href="mailto:machulyanferriol@gmail.com">machulyanferriol@gmail.com</a>
+  <ul class="contact">
+   <li><span>Phone</span><a href="tel:+639282146184">+63 928 214 6184</a></li>
+   <li><span>GitHub</span><a href="https://github.com/mjferriol" rel="noopener">github.com/mjferriol</a></li>
+   <!-- TODO: add LinkedIn. Uncomment and paste your URL:
+   <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/YOUR-HANDLE" rel="noopener">linkedin.com/in/YOUR-HANDLE</a></li> -->
+   <li><span>Location</span>BGC, Taguig City</li>
+  </ul>
+  <a class="btn solid" href="FERRIOL_resume.pdf" download>Download resume</a>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Mac Julian M. Ferriol</div></footer>
+
+<script>
+const $=s=>document.querySelector(s),root=document.documentElement;
+
+/* Theme toggle */
+const tb=$('#theme'),sync=()=>tb.setAttribute('aria-pressed',root.dataset.theme==='dark');
+sync();
+tb.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
+ try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}sync()};
+
+/* Wing demo: thin-airfoil lift, Cl = 2*pi*alpha up to about 15 degrees, then a stall drop-off */
+const aoa=$('#aoa'),foil=$('#foil'),lift=$('#lift'),cl=$('#cl'),deg=$('#deg'),note=$('#note');
+function set(a){
+ const stalled=a>15;
+ const c=stalled?Math.max(.9,1.64-.1*(a-15)):2*Math.PI*a*Math.PI/180;
+ foil.setAttribute('transform','rotate('+a+' 125 150)');
+ lift.setAttribute('y2',(116-(6+c*62)).toFixed(1));
+ cl.textContent=c.toFixed(2);deg.textContent=a+'°';
+ note.textContent=stalled?'Past about 15° a real wing stalls and lift falls.':'';
+}
+aoa.oninput=()=>set(+aoa.value);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(still){set(+aoa.value)}else{
+ const end=+aoa.value,t0=performance.now();
+ (function f(t){const p=Math.min((t-t0)/900,1);set(Math.round(end*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(f)})(t0);
+}
+
+/* Soft fade for project rows as they enter view */
+const rows=document.querySelectorAll('.row');
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ rows.forEach(r=>io.observe(r));
+}else rows.forEach(r=>r.classList.add('in'));
+</script>
+</body>
+</html>
