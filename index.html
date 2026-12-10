@@ -128,6 +128,46 @@ h3{font-size:1.2rem;font-weight:700}
 .contact span{display:inline-block;min-width:6rem;color:var(--muted)}
 footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 
+/* ---------- Prototype viewers (native <details>: keyboard and no-JS friendly) ---------- */
+.row.wide{display:block;padding:0}
+.proj summary{display:grid;gap:.3rem 1.5rem;padding:1.15rem 0;cursor:pointer;list-style:none}
+.proj summary::-webkit-details-marker{display:none}
+.proj .d{color:var(--muted)}
+.proj .meta{margin-top:.4rem}
+@media(min-width:700px){.proj summary{grid-template-columns:minmax(0,1fr) 11rem}.proj .meta{grid-column:2;grid-row:1/3;margin:0}}
+.cue{font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+.cue::before{content:"View prototype"}
+.proj[open] .cue::before{content:"Hide prototype"}
+.viewer{display:grid;gap:1.5rem;padding:.5rem 0 2.25rem}
+@media(min-width:860px){.viewer{grid-template-columns:1.15fr 1fr;gap:2.5rem}}
+.art{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem}
+.art svg{display:block;width:100%;height:auto}
+.art figcaption{color:var(--muted);font-size:.875rem;line-height:1.4;margin-top:.6rem}
+.txt p{margin:0 0 .5rem}
+.txt h5{margin:1.1rem 0 .3rem;font-size:1rem}
+.txt ul{margin:0;padding-left:1.1rem}
+.ph{border-left:4px solid var(--tag);padding-left:.8rem;color:var(--muted)}
+.ln{fill:none;stroke:var(--ink);stroke-width:2}
+.hid{stroke-dasharray:6 5;stroke-width:1.5}
+.dim{fill:none;stroke:var(--muted);stroke-width:1.5}
+.dash{fill:none;stroke:var(--line);stroke-width:2;stroke-dasharray:8 6}
+.t{fill:var(--muted);font-size:16px}
+.seg{display:flex;gap:.5rem;margin:0 0 .75rem}
+.seg button{font:inherit;font-weight:700;min-height:44px;padding:0 1rem;background:none;color:var(--ink);border:2px solid var(--ink);border-radius:var(--r);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mass{fill:var(--tag);stroke:var(--ink);stroke-width:2}
+.trace{fill:none;stroke:var(--accent);stroke-width:4;stroke-linejoin:round}
+.vib[data-state=unbal] .m2,.vib[data-state=unbal] .tb,.vib[data-state=bal] .tu{display:none}
+.note{margin:.6rem 0 0;font-weight:600}
+@media(prefers-reduced-motion:no-preference){
+ .rot{transform-origin:110px 120px;animation:spin 1.4s linear infinite}
+ .vib[data-state=unbal] .hub{animation:shake .12s linear infinite alternate}
+ .tr{animation:slide 1.2s linear infinite}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes shake{from{transform:translate(-3px,-2px)}to{transform:translate(3px,2px)}}
+ @keyframes slide{to{transform:translateX(-60px)}}
+}
+
 /* ---------- Motion: one hero entrance, soft row fade; all off for reduced motion ---------- */
 @media(prefers-reduced-motion:no-preference){
  .js .hero h1 span{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
@@ -216,9 +256,75 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
 
   <h3 class="grp">Mechanical design and prototyping</h3>
   <ul class="reg">
-   <li class="row"><div><h4>E-Collect Drop-Box Redesign</h4><p>With a project partner, modeled the bin in AutoCAD and built a small prototype of its mechanism.</p></div><div class="meta"><span class="chip">Team</span></div></li>
-   <li class="row"><div><h4>Vibration Monitor</h4><p>With a project partner, used a sensor to compare balanced and unbalanced rotation.</p></div><div class="meta"><span class="chip">Team</span></div></li>
-   <li class="row"><div><h4>AutoCAD Part Drawing</h4><p>Drafted a practice mechanical part with dimensions and front, top, and side views.</p></div></li>
+   <li class="row wide"><details class="proj"><summary><h4>E-Collect Drop-Box Redesign</h4><span class="d">With a project partner, modeled the bin in AutoCAD and built a small prototype of its mechanism.</span><span class="meta"><span class="chip">Team</span><span class="cue"></span></span></summary>
+    <div class="viewer">
+     <figure class="art">
+      <!-- REPLACE: delete the <svg> below and use your real photo or AutoCAD screenshot:
+      <img src="assets/dropbox-redesign.jpg" alt="Describe what the photo or model shows" width="920" height="600" loading="lazy"> -->
+      <svg viewBox="0 0 460 300" role="img" aria-labelledby="t1"><title id="t1">Concept schematic of a drop-box: front view on the left, exploded view on the right</title>
+       <rect class="ln" x="30" y="50" width="120" height="210"/><rect class="ln" x="50" y="80" width="80" height="16"/><rect class="ln" x="50" y="125" width="80" height="105"/>
+       <path class="dash" d="M315 20V270"/>
+       <rect class="ln" x="260" y="30" width="110" height="70"/><path class="ln" d="M278 62L352 78"/><circle class="ln" cx="315" cy="70" r="6"/>
+       <rect class="ln" x="260" y="128" width="110" height="60"/><rect class="ln" x="260" y="216" width="110" height="34"/>
+       <text class="t" x="378" y="58">Mechanism</text><text class="t" x="30" y="285">Front view</text><text class="t" x="240" y="285">Exploded view</text>
+      </svg>
+      <figcaption>Concept illustration, not my actual drawing.</figcaption>
+     </figure>
+     <div class="txt">
+      <p>A redesign of the E-Collect drop-box. My project partner and I modeled the bin in AutoCAD and built a small prototype of its mechanism.</p>
+      <h5>What I did</h5><ul><li>Modeled the bin in AutoCAD, with a project partner.</li><li>Built a small prototype of its mechanism, with a project partner.</li></ul>
+      <h5>What I learned or would improve</h5><p class="ph">[Add your own notes here, then delete this line.]</p>
+      <h5>Tools</h5><p>AutoCAD</p>
+     </div>
+    </div></details></li>
+
+   <li class="row wide"><details class="proj"><summary><h4>Vibration Monitor</h4><span class="d">With a project partner, used a sensor to compare balanced and unbalanced rotation.</span><span class="meta"><span class="chip">Team</span><span class="cue"></span></span></summary>
+    <div class="viewer">
+     <figure class="art vib" data-state="bal">
+      <div class="seg" role="group" aria-label="Rotation state"><button type="button" data-s="bal" aria-pressed="true">Balanced</button><button type="button" data-s="unbal" aria-pressed="false">Unbalanced</button></div>
+      <!-- REPLACE: delete the <svg> below and use your real photo or sensor graph:
+      <img src="assets/vibration-monitor.jpg" alt="Describe the setup or the sensor graph" width="920" height="600" loading="lazy"> -->
+      <svg viewBox="0 0 460 240" role="img" aria-labelledby="t2"><title id="t2">Concept animation of a spinning rotor next to a sensor trace</title>
+       <defs><clipPath id="cp"><rect x="230" y="50" width="210" height="140"/></clipPath></defs>
+       <path class="dash" d="M230 120H440"/>
+       <g clip-path="url(#cp)"><g class="tr tb"><path class="trace" d=""/></g><g class="tr tu"><path class="trace" d=""/></g></g>
+       <g class="hub"><g class="rot"><circle class="ln" cx="110" cy="120" r="58"/><path class="ln" d="M52 120H168M110 62V178"/><circle class="mass m1" cx="150" cy="120" r="10"/><circle class="mass m2" cx="70" cy="120" r="10"/></g><circle cx="110" cy="120" r="6" fill="currentColor"/></g>
+       <path class="ln" d="M110 178V210M90 210H130"/>
+       <text class="t" x="30" y="232">Rotor</text><text class="t" x="230" y="36">Sensor trace</text>
+      </svg>
+      <p class="note" id="vnote" aria-live="polite">Balanced: equal masses sit opposite each other, so the rotor spins smoothly and the trace stays small.</p>
+      <figcaption>Concept illustration of the general idea, not my measurements.</figcaption>
+     </figure>
+     <div class="txt">
+      <p>A project with a partner comparing balanced and unbalanced rotation using a sensor.</p>
+      <h5>What I did</h5><ul><li>Used a sensor to compare balanced and unbalanced rotation, with a project partner.</li></ul>
+      <h5>What I learned or would improve</h5><p class="ph">[Add your own notes here, then delete this line.]</p>
+      <h5>Tools</h5><p>Sensor: [add the sensor name]</p>
+     </div>
+    </div></details></li>
+
+   <li class="row wide"><details class="proj"><summary><h4>AutoCAD Part Drawing</h4><span class="d">Drafted a practice mechanical part with dimensions and front, top, and side views.</span><span class="meta"><span class="cue"></span></span></summary>
+    <div class="viewer">
+     <figure class="art">
+      <!-- REPLACE: delete the <svg> below and use your real AutoCAD screenshot or PDF export:
+      <img src="assets/autocad-part-drawing.png" alt="Describe the part and its three views" width="920" height="600" loading="lazy"> -->
+      <svg viewBox="0 0 460 300" role="img" aria-labelledby="t3"><title id="t3">Concept three-view drawing of a generic part: top, front and side views with dimension lines</title>
+       <rect class="ln" x="40" y="30" width="140" height="100"/><rect class="ln" x="70" y="50" width="80" height="60"/><circle class="ln" cx="110" cy="80" r="14"/>
+       <rect class="ln" x="40" y="190" width="140" height="40"/><rect class="ln" x="70" y="150" width="80" height="40"/><path class="ln hid" d="M96 150V230M124 150V230"/>
+       <rect class="ln" x="220" y="190" width="100" height="40"/><rect class="ln" x="240" y="150" width="60" height="40"/>
+       <path class="dim" d="M40 250V260M180 250V260M40 255H180M205 30H215M205 130H215M210 30V130M335 150H345M335 230H345M340 150V230"/>
+       <text class="t" x="82" y="278">XX mm</text><text class="t" x="222" y="85">XX mm</text><text class="t" x="352" y="195">XX mm</text>
+       <text class="t" x="40" y="20">Top view</text><text class="t" x="40" y="298">Front view</text><text class="t" x="220" y="298">Side view</text>
+      </svg>
+      <figcaption>Concept illustration, not my actual drawing. All dimensions are placeholders.</figcaption>
+     </figure>
+     <div class="txt">
+      <p>A practice mechanical part drafted in AutoCAD, shown in front, top, and side views with dimensions.</p>
+      <h5>What I did</h5><ul><li>Drafted a practice mechanical part.</li><li>Added dimensions and front, top, and side views.</li></ul>
+      <h5>What I learned or would improve</h5><p class="ph">[Add your own notes here, then delete this line.]</p>
+      <h5>Tools</h5><p>AutoCAD</p>
+     </div>
+    </div></details></li>
   </ul>
 
   <h3 class="grp">Analysis and testing</h3>
@@ -313,6 +419,22 @@ if('IntersectionObserver' in window){
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
  rows.forEach(r=>io.observe(r));
 }else rows.forEach(r=>r.classList.add('in'));
+
+/* Prototype viewers: Esc closes the open panel and returns focus to its summary */
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;
+ const d=document.activeElement.closest&&document.activeElement.closest('details.proj[open]');
+ if(d){d.open=false;d.querySelector('summary').focus()}});
+
+/* Vibration demo: sensor traces and Balanced/Unbalanced toggle */
+const wave=a=>{let p='M230 120';for(let x=230;x<=500;x+=5)p+='L'+x+' '+(120+a*Math.sin((x-230)*Math.PI/30)).toFixed(1);return p};
+document.querySelector('.tb path').setAttribute('d',wave(5));
+document.querySelector('.tu path').setAttribute('d',wave(34));
+const vib=document.querySelector('.vib'),vn=$('#vnote'),vt={
+ bal:'Balanced: equal masses sit opposite each other, so the rotor spins smoothly and the trace stays small.',
+ unbal:'Unbalanced: one mass pulls off-center, so the rotor shakes and the trace swings wider.'};
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{
+ vib.dataset.state=b.dataset.s;vn.textContent=vt[b.dataset.s];
+ document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 </script>
 </body>
 </html>
